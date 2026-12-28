@@ -1,0 +1,40 @@
+{
+  "chainId": 1,
+  "block": 26724102,
+  "blockHash": "0x246e6d427aa84292716252cd0f7169d1e539bde76033b4a7374703e9a7685992",
+  "asset": "USDC",
+  "pool": "Aave V4 Ethereum Core Hub",
+  "decimals": 6,
+  "cash": "10631319339328",
+  "book": "121646041661955",
+  "treasury": "1975095837",
+  "ownerCount": 1732,
+  "ownerClaims": "121644066535395",
+  "scenario": {
+    "trimPct": 1,
+    "excluded": 17,
+    "retained": 1715,
+    "cutoff": "1288115125901",
+    "sum": "76363861671960",
+    "spare": "0",
+    "gap": "65732542332632"
+  },
+  "sensitivity": {
+    "trimPct": 3,
+    "excluded": 51,
+    "retained": 1681,
+    "cutoff": "476990095519",
+    "sum": "49761744153032",
+    "spare": "0",
+    "gap": "39130424813704"
+  },
+  "provider": "Risk Genome by cp0x, the team behind DeFi DNA",
+  "methodVersion": "0.3-draft",
+  "protocolId": "aave-v4",
+  "coverageBps": 1392,
+  "scope": "Supplier access to existing cash only. Simultaneous requests, no other flows.",
+  "colour": "red",
+  "value": "Aave V4 Ethereum Core Hub · USDC · cash covers 13.92% of simultaneous requests by the smallest 1715 of 1732 balances · 65,732,542.332632 USDC short",
+  "action": "Keep a separate source for time-critical payments before committing funds.",
+  "limits": "A cash gap means some requests cannot settle immediately. This test does not determine principal loss, waiting time or wallet eligibility."
+}
